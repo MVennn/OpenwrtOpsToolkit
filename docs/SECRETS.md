@@ -1,5 +1,5 @@
 # 凭据与设备标识
-> 占位符语义（`<REDACTED-…>` / `<REPLACE-…>` / `<YOUR-…>`）与豁免统一见跨仓文档 `F:/Project/docs/PLACEHOLDERS.md`（在本仓库外，故意不写成仓内相对链接）。
+> 占位符语义（`<REDACTED-…>` / `<REPLACE-…>` / `<YOUR-…>`）与豁免统一见跨仓文档 `~/.dsh/docs/project-shared/PLACEHOLDERS.md`（在本仓库外，故意不写成仓内相对链接）。
 
 
 > **一句话**：本仓**存什么、不存什么**，以及真值该放在哪 —— **只写位置，不写值**。
